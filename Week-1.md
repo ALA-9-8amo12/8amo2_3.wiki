@@ -2,11 +2,11 @@
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Vragenlijst en sjabloon aangemaakt
 **Wat ga je vandaag doen?**
-
+Github in orde maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+IK verwacht geen obstakels
 ## Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
 sjabloom en vragen gemaakt
