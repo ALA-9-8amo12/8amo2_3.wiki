@@ -1,6 +1,6 @@
 # Daily Standup
 
-## Naam
+## Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan?**
 Vragenlijst en sjabloon aangemaakt
 **Wat ga je vandaag doen?**
