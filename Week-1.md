@@ -14,9 +14,10 @@ sjabloom en vragen gemaakt
 ik heb alles voor deze week al gedaan dus heb niks te doen vandaag
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Naam
+## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Sjabloon en vragenlijst maken. Github instellen.
 **Wat ga je vandaag doen?**
-
+Ik heb voor deze week alle opdrachten afgemaakt.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels/problemen.
