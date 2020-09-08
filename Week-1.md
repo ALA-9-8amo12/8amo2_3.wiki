@@ -37,3 +37,13 @@ Ik heb voor deze week alle opdrachten afgemaakt.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 Ik verwacht geen obstakels/problemen.
+
+## Gijs
+**Wat heb je sinds de vorige stand-up gedaan?**
+Dit was weer de eerste keer dit jaar, hier kregen we uitleg.
+
+**Wat ga je vandaag doen?**
+In word een sjabloon maken, en 10 tot 15 vragen voor de behoefte analyse bedenken.
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee ik denk dat dit allemaal goed komt.
