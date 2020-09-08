@@ -20,7 +20,7 @@ Ik verwacht geen obstakels
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-Matthijs Verboon
+# Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan? **
 github opgeschoont
 **Wat ga je vandaag doen? **
