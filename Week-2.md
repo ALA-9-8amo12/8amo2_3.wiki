@@ -12,12 +12,18 @@ Behoefte analyse afmaken
 
 Ik verwacht geen obstakels
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Enes Can
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+Een interview houden, beginnen aan behoefteanalyse en notuleren bij het gesprek.
+
+**Wat ga je vandaag doen?**
+
+Behoefteanalyse inleveren en beginnen aan plan van aanpak.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee, dat verwacht ik niet.
 
 
 # Matthijs Verboon
