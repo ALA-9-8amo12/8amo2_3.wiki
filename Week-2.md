@@ -67,12 +67,18 @@ Plan van aanpak maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 niet
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Enes Can
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+Behoefteanalyse ingeleverd en een start gemaakt aan plan van aanpak.
+
+**Wat ga je vandaag doen?**
+
+Plan van Aanpak afmaken en een groepversie van behoefteanalyse maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik verwacht geen problemen, wel moeten we samen werken om de groepsversie te maken
 
 # Gijs Bakker
 **Wat heb je sinds de vorige stand-up gedaan?**
