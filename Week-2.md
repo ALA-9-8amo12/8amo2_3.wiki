@@ -34,6 +34,16 @@ behoefte analyse maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
 
+# Gijs Bakker
+**Wat heb je sinds de vorige stand-up gedaan?**
+Aangezien we gisteren een interview hebben gedaan, ga ik vandaag werken aan het uitwerken van de behoefte analyse.
+
+**Wat ga je vandaag doen?**
+Behoefteanalyse inleveren en beginnen aan plan van aanpak.
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik denk dat dit allemaal moet gaan lukken.
+
 # Donderdag
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
