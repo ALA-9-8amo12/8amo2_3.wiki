@@ -67,3 +67,13 @@ niet
 **Wat ga je vandaag doen? **
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+# Gijs Bakker
+**Wat heb je sinds de vorige stand-up gedaan?**
+Sinds vorige les heb ik de behoefte analyze gemaakt.
+
+**Wat ga je vandaag doen?**
+Plan van aanpak maken en inleveren en werken aan een groepsversie van de behoefte analyse.
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik denk dat dit allemaal moet gaan lukken.
