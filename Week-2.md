@@ -45,12 +45,18 @@ Behoefteanalyse inleveren en beginnen aan plan van aanpak.
 Ik denk dat dit allemaal moet gaan lukken.
 
 # Donderdag
-# Naam
+# Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Ik heb de behoefteanalyse individueel 
 
 **Wat ga je vandaag doen? **
 
+Ik ga het plan van aanpak individueel maken en helpen met de groepsversie van de behoefteanalyse
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik verwacht geen obstakels
 
 
 # Matthijs Verboon
