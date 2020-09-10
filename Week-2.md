@@ -53,13 +53,13 @@ Ik denk dat dit allemaal moet gaan lukken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Naam
+# Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+behoefte analyse gemaakt
 **Wat ga je vandaag doen? **
-
+Plan van aanpak maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+niet
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
