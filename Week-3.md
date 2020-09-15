@@ -22,9 +22,10 @@ nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Vorige keer hebben we het plan van aanpak groepsversie gedaan
 **Wat ga je vandaag doen? **
-
+Er zijn geen andere taken meer
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels
