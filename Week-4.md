@@ -17,13 +17,13 @@ niks
 functioneel ontwerp persoonlijke versie maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-# Naam
+# Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Gewerkt aan Fo
 **Wat ga je vandaag doen? **
-
+FO afmaken en hopelijk groepsversie maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ik verwacht geen obstakels
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
