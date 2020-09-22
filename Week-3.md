@@ -18,9 +18,11 @@ nee
 
 # Gijs Bakker
 **Wat heb je sinds de vorige stand-up gedaan? **
+
 Sinds vorige stand up hebben we de persoonlijke en gezamelijk de groeps versie van de plan van aanpak weten te realiseren.
 
 **Wat ga je vandaag doen? **
+
 Kijken of we nog iets kunnen verbeteren
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
