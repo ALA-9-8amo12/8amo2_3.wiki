@@ -49,13 +49,13 @@ Ik verwacht geen obstakels
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+persoonlijke versie fo gemaakt
 **Wat ga je vandaag doen? **
-
+groepsversie fo maken/persoonlijke to maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
