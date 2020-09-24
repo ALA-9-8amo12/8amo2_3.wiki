@@ -1,11 +1,11 @@
 # Dinsdag
 
 # Enes Can
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
 Ik had alle opdrachten afgemaakt.
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 
 Aan het Functioneel Ontwerp beginnen en een groepsversie maken.
 
