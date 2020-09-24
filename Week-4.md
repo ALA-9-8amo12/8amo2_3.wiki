@@ -35,13 +35,13 @@ Ik verwacht geen obstakels
 
 # Donderdag
 
-# Noah Elstgeest
+# Enes Can
 **Wat heb je sinds de vorige stand-up gedaan? **
-Gewerkt aan FO.
+
 **Wat ga je vandaag doen? **
-FO afmaken en beginnen aan TO
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-Ik verwacht geen problemen.
+
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
