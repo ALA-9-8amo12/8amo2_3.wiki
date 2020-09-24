@@ -58,7 +58,8 @@ groepsversie fo maken/persoonlijke to maken
 nee
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Functioneel Ontwerp afgemaakt en ingeleverd.
 **Wat ga je vandaag doen? **
-
+Ik ga aan het Technisch Ontwerp werken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee.
