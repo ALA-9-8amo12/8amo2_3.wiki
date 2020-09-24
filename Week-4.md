@@ -37,10 +37,12 @@ Ik verwacht geen obstakels
 
 # Enes Can
 **Wat heb je sinds de vorige stand-up gedaan? **
+Het Functioneel Ontwerp afgemaakt en ingeleverd.
 
 **Wat ga je vandaag doen? **
-
+Ik ga beginnen aan het Technisch Ontwerp.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee, dat verwacht ik niet.
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
