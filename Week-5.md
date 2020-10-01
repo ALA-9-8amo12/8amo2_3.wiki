@@ -13,13 +13,13 @@ Groepsversie van technisch ontwerp maken.
 
 Projectgenoten om hulp vragen bij het maken van de groepsversie.
 
-# Naam
+# Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+persoonlijk technisch ontwerp gemaakt
 **Wat ga je vandaag doen? **
-
+groeps versie maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+niet echt
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
