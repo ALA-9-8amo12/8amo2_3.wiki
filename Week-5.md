@@ -1,11 +1,17 @@
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Enes Can
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+placeholder
+
+**Wat ga je vandaag doen?**
+
+placeholder
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+placeholder
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
