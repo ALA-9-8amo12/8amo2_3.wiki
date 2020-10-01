@@ -3,15 +3,15 @@
 # Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
 
-placeholder
+Aan het technisch ontwerp gewerkt.
 
 **Wat ga je vandaag doen?**
 
-placeholder
+Groepsversie van technisch ontwerp maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-placeholder
+Projectgenoten om hulp vragen bij het maken van de groepsversie.
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
