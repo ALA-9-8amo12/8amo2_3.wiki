@@ -20,13 +20,13 @@ persoonlijk technisch ontwerp gemaakt
 groeps versie maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 niet echt
-# Naam
+# Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Ik heb het TO afgemaakt.
 **Wat ga je vandaag doen? **
-
+Helpen met de groepsversie van het TO
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ik verwacht geen obstakels
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
