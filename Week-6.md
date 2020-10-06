@@ -1,11 +1,17 @@
 # Dinsdag
 
 # Enes Can
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+TO afgemaakt, groepsversie ervan gemaakt. Persoonlijke ontwikkelingsomgeving afgemaakt.
+
+**Wat ga je vandaag doen?**
+
+Groepsversie ontwikkelomgeving maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee.
 
 # Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
