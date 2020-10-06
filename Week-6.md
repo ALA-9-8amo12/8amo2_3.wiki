@@ -20,13 +20,13 @@ to groeps versie en persoonlijk ontwikkelomgeving
 niks denk ik
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-# Naam
+# Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+TO groepsversie afgemaakt
 **Wat ga je vandaag doen? **
-
+Ontwikkelingsomgeving maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ik verwacht geen obstakels
 # Donderdag
 
 # Naam
