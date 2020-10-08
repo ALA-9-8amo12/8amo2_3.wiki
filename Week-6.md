@@ -30,11 +30,17 @@ Ik verwacht geen obstakels
 # Donderdag
 
 # Enes Can
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
+individuele opdrachten afgemaakt.
+
+**Wat ga je vandaag doen?**
+
+Meehelpen aan de groepsversie van ontwikkelomgeving.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee
 
 # Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
