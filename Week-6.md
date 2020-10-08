@@ -36,13 +36,13 @@ Ik verwacht geen obstakels
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
-
-**Wat ga je vandaag doen? **
-
+# Matthijs Verboon
+**Wat heb je sinds de vorige stand-up gedaan?**
+niks
+**Wat ga je vandaag doen?**
+groepsversie ontwikkelomgeving
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
