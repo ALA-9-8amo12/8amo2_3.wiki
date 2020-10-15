@@ -36,13 +36,13 @@ nope
 
 # Donderdag
 
-# Naam
+# Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Alles was al af vorige stand-up
 **Wat ga je vandaag doen? **
-
+aan andere vakken werken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
