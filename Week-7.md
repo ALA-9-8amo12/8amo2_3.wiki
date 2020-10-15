@@ -50,13 +50,13 @@ nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
-
-**Wat ga je vandaag doen? **
-
+# Matthijs Verboon
+**Wat heb je sinds de vorige stand-up gedaan?**
+niks omdat alles af is
+**Wat ga je vandaag doen?**
+heb alles af dus niks voor project
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nope
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
