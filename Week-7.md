@@ -43,12 +43,19 @@ Alles was al af vorige stand-up
 aan andere vakken werken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
 
-**Wat ga je vandaag doen? **
+# Enes Can
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+Ontwikkelomgeving groepsversie
+
+**Wat ga je vandaag doen?**
+
+Niks, heb alles af.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee
 
 # Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
