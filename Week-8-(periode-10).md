@@ -6,13 +6,13 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+wij hebben besloten wat voor programmeertaal en wat voor versie wij deze app in gaan maken. We hebben ook al de splashscreen en hoofdmenu gemaakt.
 **Wat ga je vandaag doen?**
-
+Dingen verbeteren en helpen waar nodig
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
