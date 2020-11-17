@@ -23,11 +23,11 @@ start gemaakt met het menu
 menu afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Naam
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Begonnen met een Menu 
 **Wat ga je vandaag doen?**
-
+Verder gaan met het menu afmaken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
