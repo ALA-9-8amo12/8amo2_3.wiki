@@ -1,10 +1,13 @@
 # Dinsdag
 ## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
+Project opgesteld en op git geplaatst. Alvast een splash screen gemaakt.
 
 **Wat ga je vandaag doen?**
+Splash screen aanpassingen doorvoeren.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee.
 
 ## Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan?**
