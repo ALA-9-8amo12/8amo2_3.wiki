@@ -16,13 +16,13 @@ wij hebben besloten wat voor programmeertaal en wat voor versie wij deze app in 
 Dingen verbeteren en helpen waar nodig
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Naam
+## Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+start gemaakt met het menu
 **Wat ga je vandaag doen?**
-
+menu afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
