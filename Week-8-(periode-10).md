@@ -32,13 +32,13 @@ Verder gaan met het menu afmaken.
 
 
 # Donderdag
-## Naam
+## Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+menu afgemaakt
 **Wat ga je vandaag doen?**
-
+ander huiswerk
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
