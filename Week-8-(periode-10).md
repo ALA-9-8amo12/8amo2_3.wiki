@@ -53,9 +53,11 @@ Ik verwacht geen obstakels
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Splash screen gemaakt en aanpassingen aan menu doorgevoerd. 
 **Wat ga je vandaag doen?**
-
+Ander huiswerk. 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee. 
