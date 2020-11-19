@@ -39,13 +39,13 @@ menu afgemaakt
 ander huiswerk
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Naam
+## Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Opdracht afgemaakt
 **Wat ga je vandaag doen?**
-
+Ander huiswerk
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ik verwacht geen obstakels
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
