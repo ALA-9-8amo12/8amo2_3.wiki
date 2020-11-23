@@ -16,12 +16,13 @@ Verder gegaan met huiswerk
 Taken aanmaken in takenlijst
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
-## Naam
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Niks gerelateerd aan Ala
 **Wat ga je vandaag doen?**
-
+Vandaag ga ik werken aan de Firebase database en de connectie tussen de app.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Met de Database heb ik veel ervaring, de connectie niet en hier kunnen opstakels zijn.
 
 ## Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
