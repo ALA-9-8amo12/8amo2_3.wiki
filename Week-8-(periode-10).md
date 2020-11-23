@@ -46,7 +46,7 @@ Opdracht afgemaakt
 Ander huiswerk
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik verwacht geen obstakels
-## Naam
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
 Er is gewerkt aan het afmaken van de splashscreen en menu
 
