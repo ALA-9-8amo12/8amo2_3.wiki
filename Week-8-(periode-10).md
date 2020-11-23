@@ -48,11 +48,13 @@ Ander huiswerk
 Ik verwacht geen obstakels
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
+Er is gewerkt aan het afmaken van de splashscreen en menu
 
 **Wat ga je vandaag doen?**
+Niks met Ala
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee 
 ## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
 
