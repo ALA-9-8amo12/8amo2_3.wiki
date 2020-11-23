@@ -9,13 +9,13 @@ Ondersteunen bij firebase opdracht.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee.
 
-## Naam
+## Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Verder gegaan met huiswerk
 **Wat ga je vandaag doen?**
-
+Taken aanmaken in takenlijst
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
