@@ -63,13 +63,13 @@ nee
 
 
 # Donderdag
-## Naam
+## Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+geholpen waar kan
 **Wat ga je vandaag doen?**
-
+helpen met firebase als het nodig is ander ander huiswerk
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
