@@ -70,13 +70,13 @@ geholpen waar kan
 helpen met firebase als het nodig is ander ander huiswerk
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Naam
+## Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Takenlijst bijgewerkt
 **Wat ga je vandaag doen?**
-
+Huiswerk
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee
 ## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
 Ik heb verder gewerkt aan het data ophalen uit de database.
