@@ -80,10 +80,13 @@ nee
 ## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
 Ik heb verder gewerkt aan het data ophalen uit de database.
+
 **Wat ga je vandaag doen?**
 Vandaag ga ik het ophalen uit de database afmaken en pushen.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik heb het nooit eerder gedaan op android, dus het zal even uitzoeken zijn.
+
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
