@@ -13,12 +13,15 @@ Nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb de laatste opdracht gedaan, het ophalen van de foto en data.
 
 **Wat ga je vandaag doen?**
+Beginnen aan de volgende opdracht.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee, ik denk het niet.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
