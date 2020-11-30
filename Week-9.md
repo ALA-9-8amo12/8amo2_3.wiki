@@ -87,11 +87,11 @@ Vandaag ga ik het ophalen uit de database afmaken en pushen.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik heb het nooit eerder gedaan op android, dus het zal even uitzoeken zijn.
 
-## Naam
+## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+advies over firebase
 **Wat ga je vandaag doen?**
-
+helpen met firebase indien het nodig is
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 
