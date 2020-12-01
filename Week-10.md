@@ -32,13 +32,13 @@ Nee, ik denk het niet.
 
 
 # Dinsdag
-## Naam
+## Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Front-end bezig geweest
 **Wat ga je vandaag doen?**
-
+Hopelijk front end afmaken en daarna helpen waar nodig
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
