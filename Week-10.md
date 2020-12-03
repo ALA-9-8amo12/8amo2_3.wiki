@@ -62,13 +62,13 @@ nee
 
 
 # Donderdag
-## Naam
+## Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Gewerkt aan front-end van spelen
 **Wat ga je vandaag doen?**
-
+Hopelijk afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
