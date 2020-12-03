@@ -46,12 +46,15 @@ nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
+Begonnen met een model maken voor de data.
 
 **Wat ga je vandaag doen?**
+Verder werken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ja, ik heb dit nog nooit gedaan. Het zal dus veel uitzoeken worden.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -76,12 +79,17 @@ begonnen met oefen pagina
 verder met oefen pagina
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 denk t niet
-## Naam
+
+
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
+Weer verder gewerkt aan het data ophalen.
 
 **Wat ga je vandaag doen?**
+Verder werken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ja, het is redelijk wat opzoeken.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
