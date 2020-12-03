@@ -69,13 +69,13 @@ Gewerkt aan front-end van spelen
 Hopelijk afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Naam
+## Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+begonnen met oefen pagina
 **Wat ga je vandaag doen?**
-
+verder met oefen pagina
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+denk t niet
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
