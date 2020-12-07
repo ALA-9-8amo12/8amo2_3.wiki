@@ -6,13 +6,13 @@ Huiswerk
 Ik ga werken aan 1 van de categorieën
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
-## Naam
+## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Android huiswerk opdracht afgemaakt.
 **Wat ga je vandaag doen?**
-
+Categorie selecteren uit spinner bij view.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee.
 ## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
 Ik heb de laatste opdracht gedaan, het ophalen van de foto en data.
@@ -91,11 +91,11 @@ Verder werken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ja, het is redelijk wat opzoeken.
 
-## Naam
+## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Gewerkt aan de spinner met Matthijs
 **Wat ga je vandaag doen?**
-
+Verder met de oefen pagina.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee.
 
