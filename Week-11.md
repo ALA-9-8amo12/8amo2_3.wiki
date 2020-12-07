@@ -1,11 +1,11 @@
 # Maandag
 ## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Aan de oefen pagina gewerkt
 **Wat ga je vandaag doen?**
-
+Afmaken met Matthijs
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee
 ## Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan?**
 Gewerkt aan spelen
