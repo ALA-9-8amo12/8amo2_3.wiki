@@ -13,13 +13,13 @@ Gewerkt aan spelen
 Verder werken aan spelen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Naam
+## Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+gewerkt aan oefen
 **Wat ga je vandaag doen?**
-
+verder met oefen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
