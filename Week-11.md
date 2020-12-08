@@ -20,13 +20,13 @@ gewerkt aan oefen
 verder met oefen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Naam
+## Noah Elstgeest
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Gewerkt aan speel
 **Wat ga je vandaag doen?**
-
+Verder werken aan speel
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 
 # Dinsdag
 ## Matthijs Verboon
