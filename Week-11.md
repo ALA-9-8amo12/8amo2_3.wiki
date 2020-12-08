@@ -48,13 +48,13 @@ Vandaag ben ik begonnen aan het speel gedeelte.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Dat weet ik nog niet, we overleggen goed.
 
-## Naam
+## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Verder gewerkt aan oefen pagina
 **Wat ga je vandaag doen?**
-
+geluid implementeren
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
