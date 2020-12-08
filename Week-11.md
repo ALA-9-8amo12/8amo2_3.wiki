@@ -29,13 +29,13 @@ nee
 
 
 # Dinsdag
-## Naam
+## Matthijs Verboon
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+verder gewerkt aan oefen
 **Wat ga je vandaag doen?**
-
+verder werken aan oefen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+geen
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
