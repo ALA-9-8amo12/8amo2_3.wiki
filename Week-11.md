@@ -38,12 +38,15 @@ verder gewerkt aan oefen
 verder werken aan oefen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 geen
-## Naam
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
+Vooral geholpen met problemen van andere binnen de groep.
 
 **Wat ga je vandaag doen?**
+Vandaag ben ik begonnen aan het speel gedeelte.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Dat weet ik nog niet, we overleggen goed.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
