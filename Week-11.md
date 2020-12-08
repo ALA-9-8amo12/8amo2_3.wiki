@@ -22,11 +22,9 @@ verder met oefen
 nee
 ##  Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
-
 Vooral de andere geholpen met problemen verhelpen.
 
 **Wat ga je vandaag doen?**
-
 Vandaag ga ik aanpassingen maken aan de database.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
