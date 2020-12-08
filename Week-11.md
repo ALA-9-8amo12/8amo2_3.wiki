@@ -20,11 +20,15 @@ gewerkt aan oefen
 verder met oefen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Noah Elstgeest
+##  Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
-Gewerkt aan speel
+
+Vooral de andere geholpen met problemen verhelpen.
+
 **Wat ga je vandaag doen?**
-Verder werken aan speel
+
+Vandaag ga ik aanpassingen maken aan de database.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
 
