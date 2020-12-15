@@ -37,15 +37,15 @@
 
 
 # Dinsdag
-## Naam
+## Noah Elstgeest
 **Wat is af? En wat moet nog gedaan worden deze week?**
-
+Er is iets mis met een spinner in het oefenscherm
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Speel gewerkt en mijn examens voorbereid
 **Wat ga je vandaag doen?**
-
+Verder werken aan speel
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Matthijs Verboon
 **Wat is af? En wat moet nog gedaan worden deze week?**
 we zitten vast met iets van de oefen pagina daar gaan we aan verder
