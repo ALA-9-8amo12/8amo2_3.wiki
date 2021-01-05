@@ -78,12 +78,15 @@ verder gewerkt aan oefen
 verder gaan met oefen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 denk t niet
-## Naam
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
+Zelf heb ik nog vrij weinig gedaan, vooral de andere hellpen.
 
 **Wat ga je vandaag doen?**
+Ik kan zelf nog lastig beginnen, ik ga dus weer de andere helpen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ja, we zullen zeker tegen buggs aan lopen.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
