@@ -43,13 +43,13 @@ Aan de oefenpagina gewerkt
 Oefenpagina uitbreiden
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ja
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-
+## Noah
+**Wat heb je sinds de vorige stand-up gedaan?*
+Huiswerk gemaakt
 **Wat ga je vandaag doen?**
-
+Verder aan speel scherm
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Mogelijk
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
