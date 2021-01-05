@@ -50,13 +50,16 @@ Huiswerk gemaakt
 Verder aan speel scherm
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Mogelijk
-## Naam
+
+## Gijs
 **Wat heb je sinds de vorige stand-up gedaan?**
+Gewacht totdat de andere iets af hebben.
 
 **Wat ga je vandaag doen?**
+Actief meehelpen met bugs zoeken en meedenken, zodat we het zo snel mogelijk af kunnen hebben.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ja, ik kan mijn team zeker helpen met de problemen.
 
 # Donderdag
 ## Naam
