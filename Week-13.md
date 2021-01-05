@@ -35,13 +35,14 @@ geprobeerd de oefen pagina te doen
 verder met oefen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 mogelijk ja
-## Naam
+
+## Enes Can
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Aan de oefenpagina gewerkt
 **Wat ga je vandaag doen?**
-
+Oefenpagina uitbreiden
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ja
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
